@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Space Day - Official Campaign Poster</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@500;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #030712;
+            --panel-bg: rgba(13, 22, 41, 0.85);
+            --border-cyan: rgba(0, 220, 255, 0.3);
+            --glow-cyan: #00dcff;
+            --text-light: #f0f8ff;
+            --text-dim: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(0, 180, 255, 0.15), transparent 70%),
+                radial-gradient(circle at 80% 80%, rgba(140, 40, 200, 0.1), transparent 60%);
+            color: var(--text-light);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border-cyan);
+            background: rgba(3, 7, 18, 0.8);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 4px;
+            color: #ffffff;
+            text-transform: uppercase;
+            text-shadow: 0 0 15px rgba(0, 220, 255, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        header h1 span {
+            color: var(--glow-cyan);
+        }
+
+        header p {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            color: var(--text-dim);
+            margin-top: 0.4rem;
+            text-transform: uppercase;
+        }
+
+        main {
+            max-width: 1400px;
+            width: 100%;
+            padding: 2.5rem 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        @media (max-width: 992px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .poster-wrapper {
+            background: var(--panel-bg);
+            border: 1px solid var(--border-cyan);
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(0, 220, 255, 0.15);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        .poster-container {
+            width: 100%;
+            max-width: 680px;
+            aspect-ratio: 4 / 5;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.9);
+            position: relative;
+            background: #000;
+        }
+
+        .poster-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .controls-panel {
+            background: var(--panel-bg);
+            border: 1px solid var(--border-cyan);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .controls-panel h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            color: var(--glow-cyan);
+            border-bottom: 1px solid var(--border-cyan);
+            padding-bottom: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        .spec-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.95rem;
+            padding: 0.6rem 0;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+        }
+
+        .spec-item .label {
+            color: var(--text-dim);
+            font-weight: 500;
+        }
+
+        .spec-item .val {
+            color: #ffffff;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #0088ff 0%, #00dcff 100%);
+            color: #030712;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 1.5px;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 220, 255, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(0, 220, 255, 0.7);
+            background: linear-gradient(135deg, #00a2ff 0%, #33e2ff 100%);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: #ffffff;
+            border: 1px solid var(--border-cyan);
+            box-shadow: none;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(0, 220, 255, 0.15);
+            border-color: var(--glow-cyan);
+            box-shadow: 0 0 15px rgba(0, 220, 255, 0.3);
+        }
+
+        .badge-bar {
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+        }
+
+        .badge {
+            background: rgba(0, 220, 255, 0.1);
+            border: 1px solid rgba(0, 220, 255, 0.3);
+            color: var(--glow-cyan);
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            margin-top: auto;
+            width: 100%;
+            padding: 1.5rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--text-dim);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><span>WORLD SPACE DAY</span> CAMPAIGN</h1>
+        <p>OFFICIAL MARKETING & PROMOTIONAL POSTER INITIATIVE</p>
+    </header>
+
+    <main>
+        <div class="poster-wrapper">
+            <div class="poster-container">
+                <img id="posterImg" src="world_space_day_poster.png" alt="World Space Day Marketing Poster">
+            </div>
+        </div>
+
+        <div class="controls-panel">
+            <h2>Campaign Specifications</h2>
+
+            <div class="spec-item">
+                <span class="label">Aspect Ratio</span>
+                <span class="val">4 : 5 (Standard Poster)</span>
+            </div>
+            <div class="spec-item">
+                <span class="label">Primary Resolution</span>
+                <span class="val">1600 × 2000 px</span>
+            </div>
+            <div class="spec-item">
+                <span class="label">Ultra HD Resolution</span>
+                <span class="val">2400 × 3000 px (4K)</span>
+            </div>
+            <div class="spec-item">
+                <span class="label">Aesthetic Theme</span>
+                <span class="val">Modern Futuristic NASA Sci-Fi</span>
+            </div>
+            <div class="spec-item">
+                <span class="label">Target Platforms</span>
+                <span class="val">Instagram, Print, Notice Boards</span>
+            </div>
+
+            <div class="badge-bar">
+                <span class="badge">PRO PHOTOREALISTIC</span>
+                <span class="badge">CINEMATIC LIGHTING</span>
+                <span class="badge">CLEAN TYPOGRAPHY</span>
+            </div>
+
+            <div class="btn-group">
+                <a href="world_space_day_poster.png" download="World_Space_Day_Poster_1600x2000.png" class="btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    DOWNLOAD POSTER (HD)
+                </a>
+                <a href="world_space_day_poster_4k.png" download="World_Space_Day_Poster_2400x3000_4K.png" class="btn btn-secondary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    DOWNLOAD 4K PRINT READY
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>WORLD SPACE DAY • INSPIRE CURIOSITY & EXPLORATION • GLOBAL CAMPAIGN</p>
+    </footer>
+
+</body>
+</html>
